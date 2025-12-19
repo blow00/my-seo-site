@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/private/
 Disallow: /admin/
 
-Sitemap: https://yourdomain.vercel.app/sitemap.xml
+Sitemap: https://my-seo-site-5mvck7una-blow00s-projects.vercel.app/sitemap.xml
